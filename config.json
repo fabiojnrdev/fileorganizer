@@ -1,0 +1,15 @@
+{
+  "categorias": {
+    "PDF": [".pdf"],
+    "Documentos_Word": [".doc", ".docx", ".odt"],
+    "Planilhas": [".xls", ".xlsx", ".csv"],
+    "Apresentacoes": [".ppt", ".pptx"],
+    "Musicas": [".mp3", ".wav", ".flac", ".m4a", ".ogg"],
+    "Imagens": [".jpg", ".jpeg", ".png", ".webp", ".svg", ".gif"],
+    "Videos": [".mp4", ".mkv", ".avi", ".mov"],
+    "Compactados": [".zip", ".rar", ".7z", ".tar", ".gz"],
+    "Executaveis": [".exe", ".msi", ".deb", ".AppImage"]
+  },
+  "extensoes_ignoradas": [".crdownload", ".part", ".tmp"],
+  "pasta_outros": "Outros"
+}
