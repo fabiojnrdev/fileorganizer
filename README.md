@@ -32,7 +32,7 @@ Requer **Python 3.10+**.
 Clone o repositório e entre na pasta:
 
 ```bash
-git clone https://github.com/fabiojnrdev/file-organizer.git
+git clone https://github.com/fabiojnrdev/fileorganizer.git
 cd file-organizer
 ```
 
